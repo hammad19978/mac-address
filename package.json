@@ -1,0 +1,24 @@
+{
+  "name": "mac-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "agent.js",
+  "bin": "agent.js",
+  "scripts": {
+    "start": "node agent.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+  "cors": "^2.8.5",
+  "express": "^4.18.2",
+  "macaddress": "^0.5.1"
+},
+  "pkg": {
+    "targets": [
+      "node18-win-x64"
+    ]
+  }
+}
